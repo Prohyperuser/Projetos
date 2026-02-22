@@ -1,0 +1,87 @@
+body{
+    background-color:rgb(4, 155, 4);
+    
+    height: 40px;
+    width: 400px;
+   display: flex;
+   
+
+
+}
+
+.carda{
+    background-color: rgb(248, 253, 237);
+    height: 400px;
+    position: relative;
+    left: 100%;
+    top: 90px;
+    border: 20px solid rgb(104, 97, 97);
+    border-radius: 40px;
+
+    box-shadow: -2px 2px 2px rgb(175, 180, 197);
+    z-index: 2;
+
+}
+
+#cardi{
+    border: 5px solid rgb(78, 71, 71) ;
+    height: 390px;
+    border-radius: 20px;
+    z-index:1;
+
+
+}
+#card{ border: 3px solid;
+    border-radius: 10px;
+    height: 385px;
+
+}
+
+#valor,#desconto{
+
+    margin: 20px;
+    border-radius: 6px;
+    height: 40px;
+    margin-right: 10px;
+
+}
+#valo{
+    margin: 15px;
+}
+ #descont{
+    margin: 7px;
+ }
+
+label{
+    background-color: aqua;
+    border-radius: 10px;
+    background-origin: padding-box;
+    box-shadow: 3px 2px;
+    margin-right:2px;
+
+}
+#btn{
+    border-radius: 5px;
+    height: 50px;
+    position: absolute;
+    left: 100px;
+    top: 330px
+
+}
+
+#resultado{
+    border: 1px solid rgb(81, 80, 102);
+    max-width: 320px;
+    min-height: 30px;
+    margin-left: 10px;
+    border-radius: 10px;
+    opacity: 09;
+
+}
+
+#btn:hover{
+    box-shadow: 3px 3px 1
+    0px rgb(16, 17, 19);
+}
+
+
