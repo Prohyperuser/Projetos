@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de gastos - POO</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 500px;
+            margin: 2rem auto;
+            padding: 1rem;
+            background: #f9f9f9;
+        }
+        h1 { text-align: center; }
+        input, select, button {
+            padding: 8px;
+            margin: 5px;
+            font-size: 1rem;
+        }
+        .resumo {
+            background: #fff;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-top: 1rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        p {
+            margin: 8px 0;
+            font-weight: bold;
+        }
+        #total {
+            color: green;
+            font-size: 1.2em;
+        }
+        .erro {
+            color: red;
+            font-size: 0.9em;
+            margin-top: 5px;
+        }
+        button.reset {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button.reset:hover {
+            background-color: #c82333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Controle de Gastos 💰</h1>
+    
+    <div>
+        <input type="number" id="valor" placeholder="Valor do gasto" step="0.01">
+        <select id="categoria">
+            <option value="alimentação">🍔 Alimentação</option>
+            <option value="transporte">🚗 Transporte</option>
+            <option value="lazer">🎮 Lazer</option>
+            <option value="outros">📦 Outros</option>
+        </select>
+        <button id="adicionarBtn" onclick="adicionarGastos()">Adicionar gasto</button>
+        <button id="resetBtn" class="reset" onclick="zerarTudo()">Zerar tudo</button>
+    </div>
+    <div id="erro" class="erro"></div>
+    
+    <div class="resumo">
+        <p id="alimentação">alimentação: R$ 0,00</p>
+        <p id="transporte">transporte: R$ 0,00</p>
+        <p id="lazer">lazer: R$ 0,00</p>
+        <p id="outros">outros: R$ 0,00</p>
+        <hr>
+        <p id="total">total: R$ 0,00</p>
+    </div>
+
+    <script src="script1.js"></script>
+</body>
+</html>
